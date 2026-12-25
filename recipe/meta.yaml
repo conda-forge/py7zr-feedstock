@@ -1,5 +1,5 @@
 {% set name = "py7zr" %}
-{% set version = "1.1.4" %}
+{% set version = "1.1.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7674697559bd06b697bf6e8249985cee6dc704a4b07b8e11f24d0b1695707c3e
+  sha256: 54d5082828cc9850604f7c2ef11b50e2dd1492cbd2e01499cd3b91db044bfa2d
 
 build:
   number: 0
